@@ -9,3 +9,4 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 ***
 
 ![x10](https://github.com/OsnielLopes/Source-Code-Inspection/blob/master/x10.png)
+[1.3 Especificação dos Casos de Uso](vhj)
