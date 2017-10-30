@@ -11,7 +11,11 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 ![x10](https://github.com/OsnielLopes/Source-Code-Inspection/blob/master/x10.png)
 ***
 
-[1.3 Especificação dos Casos de Uso](https://github.com/OsnielLopes/Source-Code-Inspection/blob/master/x13.png)
+1.3 Especificação dos Casos de Uso
 ***
-[1.3.1 CSU01 – Inserir dinheiro ](x13)
+[1.3.1 CSU01 – Inserir dinheiro ](https://github.com/OsnielLopes/Source-Code-Inspection/blob/master/x13.png)
 ![x13](https://github.com/OsnielLopes/Source-Code-Inspection/blob/master/x13.png)
+
+![x6](https://github.com/OsnielLopes/Source-Code-Inspection/blob/master/x6.png)
+***
+[1.3.2 CSU02 – Solicitar bilhete ](jvbj)
