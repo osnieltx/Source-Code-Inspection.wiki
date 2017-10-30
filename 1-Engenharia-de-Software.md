@@ -1,5 +1,11 @@
 As estações de trem freqüentemente fornecem máquinas de vender bilhetes que imprimem um bilhete quando um cliente insere a quantia correta para pagar a passagem. As máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua operação.
 
 [1.1 Catálogo de Atores](https://github.com/OsnielLopes/Source-Code-Inspection/blob/master/x1.png)
+***
+
 ![x1](https://github.com/OsnielLopes/Source-Code-Inspection/blob/master/x1.png)
 
+[1.2 Diagrama dos Casos de Uso](https://github.com/OsnielLopes/Source-Code-Inspection/blob/master/x10.png)
+***
+
+![x10](https://github.com/OsnielLopes/Source-Code-Inspection/blob/master/x10.png)
