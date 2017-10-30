@@ -20,4 +20,6 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 
 [1.3.2 CSU02 – Solicitar bilhete ](https://github.com/OsnielLopes/Source-Code-Inspection/blob/master/x6.png)
 ***
-![x6](https://github.com/OsnielLopes/Source-Code-Inspection/blob/master/x5.png)
+![x5](https://github.com/OsnielLopes/Source-Code-Inspection/blob/master/x5.png)
+
+![x4](https://github.com/OsnielLopes/Source-Code-Inspection/blob/master/x4.png)
